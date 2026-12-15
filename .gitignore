@@ -1,0 +1,6 @@
+node_modules
+.next
+_src
+*.tsbuildinfo
+.env*
+.DS_Store
