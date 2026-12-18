@@ -3,7 +3,7 @@ export type Locale = (typeof locales)[number];
 export const defaultLocale: Locale = "en";
 export const isLocale = (v: string): v is Locale => (locales as readonly string[]).includes(v);
 
-export const serviceKeys = ["residency", "tax", "import", "company", "transfers", "licence"] as const;
+export const serviceKeys = ["residency", "tax", "import", "company", "banking", "transfers", "licence"] as const;
 export type ServiceKey = (typeof serviceKeys)[number];
 export type PageKey = "home" | "services" | "team" | "contact" | "privacy" | ServiceKey;
 
@@ -15,6 +15,7 @@ export const paths: Record<PageKey, Record<Locale, string>> = {
   tax: { en: "services/tax-registration", es: "servicios/registro-fiscal-ruc" },
   import: { en: "services/import-household-goods", es: "servicios/importacion-de-menaje-y-bienes" },
   company: { en: "services/company-incorporation", es: "servicios/constitucion-de-sociedades" },
+  banking: { en: "services/bank-account-opening", es: "servicios/apertura-de-cuenta-bancaria" },
   transfers: { en: "services/property-vehicle-transfers", es: "servicios/traspaso-de-propiedades-y-vehiculos" },
   licence: { en: "services/drivers-licence", es: "servicios/licencia-de-conducir" },
   team: { en: "who-we-are", es: "quienes-somos" },

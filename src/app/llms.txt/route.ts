@@ -10,7 +10,7 @@ export function GET() {
   const lines = [
     "# Zafpan",
     "",
-    "> Zafpan, S.A. is a Panama-based relocation and immigration services company. A Panamanian attorney (Yersil Nikolas Sánchez Espino) and an expat consultant, South African attorney Mireille Robinson, help people move to Panama: residency visas, tax registration, import of goods, company/foundation/trust incorporation, property, vehicle and vessel transfers, and driver's and skipper's licences.",
+    "> Zafpan, S.A. is a Panama-based relocation and immigration services company. A Panamanian attorney (Yersil Nikolas Sánchez Espino) and an expat consultant, South African attorney Mireille Robinson, help people move to Panama: residency visas, tax registration, bank account opening, import of goods, company/foundation/trust incorporation, property, vehicle and vessel transfers, and driver's and skipper's licences.",
     "",
     `Contact: ${site.email} · WhatsApp +${site.phoneRaw} · Big Creek, Isla Colón, Bocas del Toro, Panama. Languages: English, Spanish.`,
     "",

@@ -51,7 +51,7 @@ export function baseGraph(locale: Locale) {
         },
         areaServed: { "@type": "Country", name: "Panama" },
         availableLanguage: ["English", "Spanish"],
-        knowsAbout: ["Panama residency visas", "Immigration to Panama", "Panama tax registration", "Panama company incorporation", "Panama property transfers"],
+        knowsAbout: ["Panama residency visas", "Immigration to Panama", "Panama tax registration", "Panama bank account opening for foreigners", "Panama company incorporation", "Panama property transfers"],
         founder: [{ "@id": personId("nikolas") }, { "@id": personId("mireille") }],
         contactPoint: { "@type": "ContactPoint", telephone: `+${site.phoneRaw}`, email: site.email, contactType: "customer service", availableLanguage: ["English", "Spanish"] },
       },

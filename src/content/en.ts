@@ -6,11 +6,11 @@ export const en: Dict = {
   meta: {
     home: {
       title: "Panama Relocation & Residency Visa Services",
-      description: "Move to Panama with confidence. A Panamanian attorney and an expat consultant handle your visa, tax registration, company setup and property transfers.",
+      description: "Move to Panama with confidence. A Panamanian attorney and an expat consultant handle your visa, tax registration, bank account opening, company setup and property transfers.",
     },
     services: {
       title: "Relocation & Immigration Services in Panama",
-      description: "Residency visas, tax registration, imports, company setup, property and vehicle transfers and driver's licences: all your Panama relocation services.",
+      description: "Residency visas, tax registration, bank accounts, imports, company setup, property and vehicle transfers and driver's licences: all your Panama relocation services.",
     },
     team: {
       title: "Who We Are: Panamanian Attorney & Expat Consultant",
@@ -83,7 +83,7 @@ export const en: Dict = {
     { q: "Do I need a Panamanian lawyer to apply for residency?", a: "Yes. Residency applications in Panama are filed through a Panamanian attorney. At Zafpan that is Yersil Nikolas Sánchez Espino, supported by Mireille Robinson as your consultant." },
     { q: "I don't speak Spanish. Can you still help me?", a: "Yes, that is exactly where we help most. Mireille is an English-speaking consultant who has been through the process herself and will guide you, and we explain every step clearly." },
     { q: "Can you start the process while I am still abroad?", a: "Often, yes. Preparing documents and planning can begin before you arrive, although some steps require you to be in Panama. We tell you upfront which ones." },
-    { q: "Which services does Zafpan offer?", a: "Residency visa applications, tax registration, import of goods, incorporation of companies, Private Interest Foundations and Trusts, registration of property, vehicle and vessel transfers, and driver's and skipper's licences." },
+    { q: "Which services does Zafpan offer?", a: "Residency visa applications, tax registration, bank account opening, import of goods, incorporation of companies, Private Interest Foundations and Trusts, registration of property, vehicle and vessel transfers, and driver's and skipper's licences." },
     { q: "How much does it cost and how long does it take?", a: "Both depend on the service and on your situation. After a first conversation we explain the process, the likely timeline and our fees upfront. Government fees are separate and set by the authorities." },
     { q: "Where are you based?", a: "Mireille is based in Big Creek, Isla Colón, Bocas del Toro, and Nikolas practises in Panama City. We work with clients across Panama and with people preparing to move from abroad." },
   ],
@@ -273,6 +273,37 @@ export const en: Dict = {
         { q: "Do I need a company to get residency?", a: "Not always. Some residency routes involve a company or investment, others do not. We advise on this as part of your residency assessment." },
         { q: "Are there ongoing obligations?", a: "Yes. These typically include annual fees, maintaining a resident agent, keeping corporate records and meeting tax obligations. We help you stay on top of them." },
         { q: "What is a Private Interest Foundation?", a: "It is a separate legal entity created under Panamanian law, often used for asset holding and succession planning. We explain how it works and whether it suits your situation." },
+      ],
+    },
+    banking: {
+      name: "Bank account opening",
+      card: "Guidance and legal support to open a Panamanian bank account as a foreigner, with the right paperwork from the start.",
+      metaTitle: "Open a Panama Bank Account as a Foreigner",
+      metaDescription: "Opening a bank account in Panama as an expat? We prepare your documents, source-of-funds file and bank introductions, with a Panamanian attorney.",
+      h1: "Open a *bank account* in Panama as a foreigner",
+      lead: "Panamanian banks have tightened their due diligence, and foreigners are often asked for more documents and a clear economic link to Panama. We prepare your file, introduce you to suitable banks and accompany you through the process.",
+      serviceType: "Bank account opening assistance for foreigners",
+      includedTitle: "What we handle for you",
+      included: [
+        { t: "Bank and account selection", d: "We help you identify which banks and account types fit your profile, whether you are a resident or still applying for residency." },
+        { t: "Document checklist", d: "A clear list of what the bank will ask for, typically a valid passport, proof of address, a bank reference and proof of income or activity." },
+        { t: "Source-of-funds file", d: "Banks must verify where your money comes from. We help you organise the supporting documents so your file is complete and consistent." },
+        { t: "Apostille and translation", d: "Guidance on apostilles, certified translations and notarised copies of foreign documents when the bank requires them." },
+        { t: "Introductions and follow-up", d: "We submit your application, communicate with the bank and follow up so your file does not stall." },
+        { t: "Accounts for your company", d: "Support opening a corporate account for your Panamanian company or foundation, including the documents of its directors and beneficial owners." },
+      ],
+      steps: [
+        { t: "Assessment", d: "We review your profile, residency status and what you need the account for." },
+        { t: "Preparation", d: "We gather and organise your documents, apostilles and source-of-funds evidence." },
+        { t: "Application", d: "We submit your application to the selected bank and handle its questions." },
+        { t: "Activation", d: "We follow up until the account is open and you know how to use it." },
+      ],
+      faqs: [
+        { q: "Can a foreigner open a bank account in Panama?", a: "Yes, but each bank sets its own requirements. Many prefer clients who are residents or who have a clear economic link to Panama, and due diligence is strict. We help you present a complete file." },
+        { q: "Do I need to be a resident?", a: "Not always. Some banks accept non-residents, usually with higher minimum deposits and more documentation. Having residency or a residency application in progress generally makes the process easier." },
+        { q: "Can I open the account from abroad?", a: "In some cases, yes, with a local attorney acting under a power of attorney, although the bank may still require original forms or an in-person step. We tell you what applies to the bank you choose." },
+        { q: "How long does it take?", a: "It varies by bank and by how complete your file is. Foreigners should expect it to take weeks and sometimes longer. A well-prepared file is the best way to avoid delays." },
+        { q: "Can you guarantee the bank will approve my account?", a: "No. The decision always belongs to the bank, which can decline without giving reasons. What we do is prepare your application properly and give you the best chance of approval." },
       ],
     },
     transfers: {
