@@ -26,7 +26,7 @@ export const en: Dict = {
     skip: "Skip to content", menu: "Open menu", closeMenu: "Close menu", services: "Services", team: "Who we are", contact: "Contact", home: "Home",
     whatsapp: "WhatsApp", language: "Language", learnMore: "Learn more", allServices: "All services", breadcrumbs: "Breadcrumb", primaryNav: "Primary",
     footerTag: "Relocation & immigration services in Panama.", rights: "All rights reserved.", privacy: "Privacy policy",
-    phone: "Phone", email: "Email", office: "Office", officeLine: "Mireille Robinson, Consultant", openMaps: "Open in Google Maps",
+    phone: "Phone", email: "Email", office: "Office", officeLine: "Mireille Robinson, Consultant", openMaps: "Open in Google Maps", kyc: "Client verification (KYC)", kycLine: "Complete your KYC form securely online",
     scroll: "Scroll", related: "Other services", faq: "FAQ", faqTitle: "Frequently asked *questions*", ready: "Get started",
     readyTitle: "Ready to talk about your move?", readySub: "Send us a message on WhatsApp and tell us a little about your plans. We will come back to you with the next steps.",
     bookCta: "Message us on WhatsApp",

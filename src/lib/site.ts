@@ -6,6 +6,7 @@ export const site = {
   phoneRaw: "50760471107",
   email: "robinson@zafpan.com",
   address: { street: "Big Creek, Isla Colón", postal: "01001", city: "Bocas del Toro", country: "Panama", countryCode: "PA" },
+  kycUrl: "https://kyc.ynselegal.com",
   mapsUrl: "https://www.google.com/maps/search/?api=1&query=Big+Creek+Isla+Colon+Bocas+del+Toro+Panama",
   updated: "2026-12-13",
 };

@@ -26,7 +26,7 @@ export const es: Dict = {
     skip: "Saltar al contenido", menu: "Abrir menú", closeMenu: "Cerrar menú", services: "Servicios", team: "Quiénes somos", contact: "Contacto", home: "Inicio",
     whatsapp: "WhatsApp", language: "Idioma", learnMore: "Saber más", allServices: "Todos los servicios", breadcrumbs: "Ruta de navegación", primaryNav: "Principal",
     footerTag: "Servicios de reubicación e inmigración en Panamá.", rights: "Todos los derechos reservados.", privacy: "Política de privacidad",
-    phone: "Teléfono", email: "Correo", office: "Oficina", officeLine: "Mireille Robinson, Consultora", openMaps: "Abrir en Google Maps",
+    phone: "Teléfono", email: "Correo", office: "Oficina", officeLine: "Mireille Robinson, Consultora", openMaps: "Abrir en Google Maps", kyc: "Verificación de clientes (KYC)", kycLine: "Complete su formulario KYC de forma segura en línea",
     scroll: "Desplazar", related: "Otros servicios", faq: "Preguntas frecuentes", faqTitle: "Preguntas *frecuentes*", ready: "Comencemos",
     readyTitle: "¿Listo para hablar de su mudanza?", readySub: "Escríbanos por WhatsApp y cuéntenos un poco sobre sus planes. Le responderemos con los siguientes pasos.",
     bookCta: "Escríbanos por WhatsApp",

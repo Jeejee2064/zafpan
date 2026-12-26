@@ -5,7 +5,7 @@ import Link from "next/link";
 import { href, serviceKeys, type Locale } from "@/lib/i18n";
 import { getDict } from "@/content";
 import { site, wa } from "@/lib/site";
-import { Arrow, Mail, Phone, Pin, WhatsApp } from "./icons";
+import { Arrow, Mail, Phone, Pin, Shield, WhatsApp } from "./icons";
 import { Reveal } from "./motion";
 import { Rich } from "./rich";
 
@@ -40,6 +40,7 @@ export function ContactSection({ locale, h1 = false }: { locale: Locale; h1?: bo
               <li><a href={`mailto:${site.email}`} className="group flex items-center gap-5"><span className={ring}><Mail className="size-5" /></span><span><span className="block text-xs uppercase tracking-widest text-ivory/50">{d.ui.email}</span><span className="text-xl">{site.email}</span></span></a></li>
               <li><a href={site.mapsUrl} target="_blank" rel="noopener noreferrer" className="group flex items-start gap-5"><span className={ring}><Pin className="size-5" /></span>
                 <address className="not-italic"><span className="block text-xs uppercase tracking-widest text-ivory/50">{d.ui.office}</span><span className="text-lg leading-snug">{d.ui.officeLine}<br />{site.address.street}, {site.address.postal} {site.address.city}, {site.address.country}</span><span className="mt-1 block text-sm text-sand underline-offset-4 group-hover:underline">{d.ui.openMaps}</span></address></a></li>
+              <li><a href={site.kycUrl} target="_blank" rel="noopener noreferrer" className="group flex items-center gap-5"><span className={ring}><Shield className="size-5" /></span><span><span className="block text-xs uppercase tracking-widest text-ivory/50">{d.ui.kyc}</span><span className="text-xl">{d.ui.kycLine}</span><span className="mt-1 block text-sm text-sand underline-offset-4 group-hover:underline">kyc.ynselegal.com</span></span></a></li>
             </ul>
           </Reveal>
         </div>

@@ -26,7 +26,7 @@ export type Dict = {
     skip: string; menu: string; closeMenu: string; services: string; team: string; contact: string; home: string;
     whatsapp: string; language: string; learnMore: string; allServices: string; breadcrumbs: string; primaryNav: string;
     footerTag: string; rights: string; privacy: string; phone: string; email: string; office: string; officeLine: string;
-    openMaps: string; scroll: string; related: string; faq: string; faqTitle: string; ready: string; readyTitle: string;
+    openMaps: string; kyc: string; kycLine: string; scroll: string; related: string; faq: string; faqTitle: string; ready: string; readyTitle: string;
     readySub: string; bookCta: string; disclaimer: string; notFoundTitle: string; notFoundText: string; backHome: string;
   };
   hero: { eyebrow: string; lines: [string, string, string]; sub: string; cta1: string; cta2: string };
